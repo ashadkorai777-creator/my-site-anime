@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnimeStream</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h1 class="logo">AnimeStream</h1>
+
+    <input type="text" id="search" placeholder="Search anime...">
+
+    <select id="category">
+        <option value="all">All</option>
+        <option value="Action">Action</option>
+        <option value="Romance">Romance</option>
+        <option value="Horror">Horror</option>
+    </select>
+
+    <button onclick="toggleBlur()">Adult Blur</button>
+    <button onclick="showWatchlist()">Watchlist</button>
+    <a href="pages/profile.html">Profile</a>
+</header>
+
+<section id="anime-container"></section>
+
+<script src="js/script.js"></script>
+<script src="js/watchlist.js"></script>
+</body>
+</html>

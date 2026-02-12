@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Player</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h2>Anime Player</h2>
+
+<video width="80%" controls>
+    <source src="" type="video/mp4">
+    Your browser does not support video.
+</video>
+
+<button>Download</button>
+
+<br><br>
+<a href="../index.html">Back to Home</a>
+
+</body>
+</html>

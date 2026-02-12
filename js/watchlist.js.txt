@@ -1,0 +1,13 @@
+function addToWatchlist(title) {
+    let list = JSON.parse(localStorage.getItem("watchlist")) || [];
+    if (!list.includes(title)) {
+        list.push(title);
+        localStorage.setItem("watchlist", JSON.stringify(list));
+        alert("Added to Watchlist!");
+    }
+}
+
+function showWatchlist() {
+    let list = JSON.parse(localStorage.getItem("watchlist")) || [];
+    alert("Your Watchlist:\n\n" + list.join("\n"));
+}
